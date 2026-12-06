@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">Wobbly Run</string>
+    <string name="developer_brand">ShriTechKit</string>
+    <string name="btn_play">PLAY</string>
+    <string name="btn_select">SELECT</string>
+    <string name="btn_equip">EQUIP</string>
+    <string name="btn_equipped">EQUIPPED</string>
+    <string name="btn_unlock">UNLOCK</string>
+    <string name="btn_resume">RESUME</string>
+    <string name="btn_restart">RESTART</string>
+    <string name="btn_retry">RETRY</string>
+    <string name="btn_home">HOME</string>
+    <string name="btn_back">BACK</string>
+    <string name="btn_share">SHARE</string>
+    <string name="btn_claim">CLAIM</string>
+    <string name="btn_claim_all">CLAIM REWARD</string>
+    <string name="title_paused">PAUSED</string>
+    <string name="title_game_over">GAME OVER</string>
+    <string name="title_choose_character">CHOOSE YOUR CHARACTER</string>
+    <string name="title_character_shop">CHARACTER SHOP</string>
+    <string name="title_cosmetic_shop">COSMETIC SHOP</string>
+    <string name="title_daily_rewards">7 DAY REWARDS</string>
+    <string name="title_settings">SETTINGS</string>
+    <string name="title_achievements">ACHIEVEMENTS</string>
+    <string name="label_score">SCORE</string>
+    <string name="label_best_score">BEST SCORE</string>
+    <string name="label_music">Music</string>
+    <string name="label_sound">Sound</string>
+    <string name="label_vibration">Vibration</string>
+    <string name="label_language">Language</string>
+    <string name="nav_character">CHARACTER</string>
+    <string name="nav_shop">SHOP</string>
+    <string name="nav_rewards">REWARDS</string>
+    <string name="nav_achievements">ACHIEVEMENTS</string>
+    <string name="nav_settings">SETTINGS</string>
+</resources>

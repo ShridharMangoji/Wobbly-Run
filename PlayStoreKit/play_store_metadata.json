@@ -1,0 +1,73 @@
+{
+  "appTitle": "Wobbly Run: 3D Jelly Runner",
+  "appTitleLength": 27,
+  "launcherLabel": "Wobbly Run",
+  "applicationId": "com.ShriTechKit.WobblyRun",
+  "developer": "ShriTechKit",
+  "versionName": "1.0",
+  "versionCode": 1,
+  "shortDescription": "Dash, jump, and slide across 6 vibrant 3D worlds as a bouncy jelly runner.",
+  "shortDescriptionLength": 74,
+  "category": "Games > Arcade",
+  "tags": [
+    "Endless Runner",
+    "Action",
+    "Arcade",
+    "Offline",
+    "Single Player",
+    "Stylized",
+    "Casual"
+  ],
+  "contentRating": {
+    "esrb": "Everyone",
+    "pegi": "PEGI 3",
+    "iarc": "3+"
+  },
+  "orientation": "Landscape",
+  "offlineCapable": true,
+  "containsAds": true,
+  "inAppPurchases": true,
+  "monetization": {
+    "adMobAppId": "ca-app-pub-6160291948538914~9365227731",
+    "adUnits": {
+      "appOpen": "ca-app-pub-6160291948538914/7860574375",
+      "banner": "ca-app-pub-6160291948538914/2099760047",
+      "interstitial1": "ca-app-pub-6160291948538914/5133117490",
+      "interstitial2": "ca-app-pub-6160291948538914/4931158709",
+      "nativeAdvanced": "ca-app-pub-6160291948538914/7174178663",
+      "rewarded": "ca-app-pub-6160291948538914/7567709141",
+      "rewardedInterstitial": "ca-app-pub-6160291948538914/5338352816"
+    },
+    "billingProducts": [
+      { "productId": "remove_ads", "type": "non_consumable", "defaultPrice": "$2.99" },
+      { "productId": "starter_bundle", "type": "non_consumable", "defaultPrice": "$4.99" },
+      { "productId": "coins_pack_small", "type": "consumable", "coins": 1000, "defaultPrice": "$0.99" },
+      { "productId": "coins_pack_medium", "type": "consumable", "coins": 3500, "defaultPrice": "$2.99" },
+      { "productId": "coins_pack_mega", "type": "consumable", "coins": 10000, "defaultPrice": "$6.99" }
+    ]
+  },
+  "assets": {
+    "appIcon": "icon/app_icon_512x512.png",
+    "featureGraphic": "feature_graphic/feature_graphic_1024x500.png",
+    "phoneScreenshots": [
+      "screenshots/phone_landscape/01_gameplay_sky_world.png",
+      "screenshots/phone_landscape/02_six_worlds_and_jellies.png",
+      "screenshots/phone_landscape/03_wobbly_run_hero.png",
+      "screenshots/phone_landscape/04_sky_castle_bridge.png",
+      "screenshots/phone_landscape/05_daily_rewards_treasure.png",
+      "screenshots/phone_landscape/06_complete_ui_showcase.png"
+    ],
+    "tablet7InchScreenshots": [
+      "screenshots/tablet_7inch/01_gameplay_sky_world.png",
+      "screenshots/tablet_7inch/02_six_worlds_and_jellies.png",
+      "screenshots/tablet_7inch/03_wobbly_run_hero.png",
+      "screenshots/tablet_7inch/05_daily_rewards_treasure.png"
+    ],
+    "tablet10InchScreenshots": [
+      "screenshots/tablet_10inch/01_tablet_gameplay.png",
+      "screenshots/tablet_10inch/02_tablet_worlds_jellies.png",
+      "screenshots/tablet_10inch/03_tablet_hero.png",
+      "screenshots/tablet_10inch/04_tablet_rewards.png"
+    ]
+  }
+}

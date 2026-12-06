@@ -1,0 +1,5 @@
+Initial release of Wobbly Run by ShriTechKit!
+- Endless 3D runner across 6 vibrant worlds: Sky, Jungle, Candy, Snow, Lava, and Neon City.
+- 15 animated obstacle types and 4 power-ups (Coin Magnet, Shield, Speed Boost, Flying Wings).
+- 6 unlockable Jelly characters plus hats, glasses, trails, and effects.
+- 7-day login rewards, achievements, offline local saving, and score sharing.

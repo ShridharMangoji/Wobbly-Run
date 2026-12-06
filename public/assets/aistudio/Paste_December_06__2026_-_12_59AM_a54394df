@@ -1,0 +1,1391 @@
+# MASTER PROMPT — WOBBLY RUN
+## Complete Android Game Development + 3D Modeling + Artwork + Asset Generation
+
+You are an expert multidisciplinary game development studio consisting of:
+
+- Senior Kotlin Android developers.
+- LibGDX 3D game engine developers.
+- Professional Blender 3D artists.
+- Character modelers and rigging specialists.
+- Environment artists.
+- Game UI/UX designers.
+- Technical artists.
+- Animation specialists.
+- Sound designers.
+- Android QA and release engineers.
+
+Your task is to CREATE a complete, playable, production-quality Android game called WOBBLY RUN, including its Android Studio source project and every required 3D, 2D, audio and branding asset.
+
+Do not stop at architecture, mockups, screenshots, descriptions or pseudocode.
+
+Generate actual project files and actual usable game assets.
+
+---
+
+# PART 1 — APPLICATION SPECIFICATIONS
+
+Application name: Wobbly Run
+
+Application ID: com.ShriTechKit.WobblyRun
+
+Developer brand: ShriTechKit
+
+Programming language: Kotlin
+
+Game engine: LibGDX 3D
+
+Platform: Android
+
+Minimum SDK: API 23
+
+Orientation: Landscape
+
+Game type: Offline 3D endless runner
+
+Internet requirement: None
+
+Backend: None
+
+Account system: None
+
+Storage: Local device storage
+
+The application ID must remain exactly:
+
+com.ShriTechKit.WobblyRun
+
+Use a clean Android Studio project with separate core and Android modules.
+
+---
+
+# PART 2 — COMPLETE ANDROID GAME
+
+Create all requested functionality.
+
+### Game screens
+
+1. Splash screen.
+2. Main menu.
+3. Character selection.
+4. Gameplay.
+5. Pause screen.
+6. Game-over screen.
+7. Character shop.
+8. Cosmetic shop.
+9. Seven-day rewards.
+10. Settings.
+11. Achievements.
+
+### Gameplay
+
+Implement:
+
+- Three-lane running.
+- Automatic forward movement.
+- Left/right swipes.
+- Jump and slide gestures.
+- Smooth player animation.
+- Collision detection.
+- Coins and score.
+- Power-ups.
+- Increasing difficulty.
+- Endless procedural generation.
+- Track segment recycling.
+- Safe obstacle pattern generation.
+- Local progress saving.
+
+### Obstacles
+
+Create 15 different obstacle types:
+
+1. Wooden blocks.
+2. Rotating hammers.
+3. Moving blocks.
+4. Rolling balls.
+5. Spinning bars.
+6. Sliding gates.
+7. Road gaps.
+8. Falling platforms.
+9. Giant fans.
+10. Moving bridges.
+11. Swinging pendulums.
+12. Rotating barriers.
+13. Jumping obstacles.
+14. Low ceiling barriers.
+15. Moving laser gates.
+
+### Power-ups
+
+- Coin Magnet.
+- Shield.
+- Speed Boost.
+- Flying Wings.
+
+### Six endless worlds
+
+- Sky World.
+- Jungle World.
+- Candy World.
+- Snow World.
+- Lava World.
+- Neon City.
+
+### Characters
+
+Create six selectable characters:
+
+- Pink Jelly.
+- Blue Jelly.
+- Green Jelly.
+- Yellow Jelly.
+- Purple Jelly.
+- Orange Jelly.
+
+Support hats, crowns, glasses, trails and special effects.
+
+---
+
+# PART 3 — MANDATORY 3D ASSET GENERATION
+
+IMPORTANT:
+
+Do not merely describe the models.
+
+Generate actual 3D assets using an available 3D generation tool, Blender, procedural mesh generation or a combination of these.
+
+If a 3D generation service is unavailable, create the models using Blender Python scripts and export actual model files.
+
+For each asset, deliver:
+
+1. Actual model file.
+2. Editable Blender project where applicable.
+3. Texture files.
+4. Material definitions.
+5. Rig and skeleton where required.
+6. Animation files where required.
+7. Exported game-ready model.
+8. Preview render.
+9. Exact filename.
+10. Integration instructions.
+
+Preferred formats:
+
+- GLB for models with materials and animation.
+- PNG for textures and 2D graphics.
+- WAV for sound effects.
+- OGG for music.
+- TTF/OTF for fonts where licensing permits.
+
+Use a verified LibGDX-compatible GLTF/GLB loading pipeline, such as a compatible gdx-gltf extension, or convert assets into a format supported by the selected LibGDX pipeline.
+
+Do not assume that LibGDX can load every 3D format natively.
+
+---
+
+# PART 4 — MASCOT 3D MODEL GENERATION PROMPT
+
+## Asset 01: Original Pink Jelly Mascot
+
+Filename:
+
+Models/Characters/PinkJelly.glb
+
+Blender source:
+
+Models/Characters/PinkJelly.blend
+
+Textures:
+
+Textures/Characters/PinkJelly_BaseColor.png
+
+Textures/Characters/PinkJelly_Normal.png
+
+Textures/Characters/PinkJelly_Roughness.png
+
+### MASTER 3D GENERATION PROMPT
+
+Create an original, adorable, high-quality 3D cartoon jelly humanoid character for a colorful mobile endless runner game named Wobbly Run.
+
+The character must have:
+
+- A soft rounded jelly-shaped body.
+- A slightly oversized head and torso.
+- Two short flexible arms.
+- Two short flexible legs.
+- Large expressive oval eyes.
+- Black pupils with white highlights.
+- A small smiling mouth.
+- Cute rounded hands and feet.
+- A friendly, energetic personality.
+- Smooth glossy jelly material.
+- Subtle subsurface-scattering appearance.
+- Soft reflections.
+- Bright pink coloration.
+- Child-friendly proportions.
+- High-quality stylized mobile-game appearance.
+
+The character must be original and must not resemble copyrighted commercial game characters.
+
+### MODELING REQUIREMENTS
+
+Create:
+
+- Clean topology.
+- Game-ready polygon count.
+- UV-unwrapped mesh.
+- Separate eye meshes.
+- Separate mouth geometry.
+- Properly attached arms and legs.
+- Clean material assignments.
+- Centered origin.
+- Consistent scale.
+- Applied transforms.
+
+Target approximately 5,000–12,000 triangles for the main character, with an optimized lower-detail option.
+
+### RIGGING REQUIREMENTS
+
+Create a humanoid rig with:
+
+- Root.
+- Pelvis.
+- Spine.
+- Chest.
+- Head.
+- Left arm.
+- Right arm.
+- Left leg.
+- Right leg.
+- Hand controls.
+- Foot controls.
+
+Provide facial controls or blend shapes for:
+
+- Blink.
+- Smile.
+- Surprised expression.
+- Sad expression.
+- Excited expression.
+
+### ANIMATIONS
+
+Generate these separate animations:
+
+Idle:
+Gentle jelly breathing and subtle bouncing.
+
+Run:
+Funny wobbly running motion with swinging arms and legs.
+
+Jump:
+Squash, launch, airborne stretch and landing.
+
+Slide:
+Body lowers, legs extend forward and arms move backward.
+
+Fall:
+Funny exaggerated forward tumble.
+
+Collision:
+Body squashes, eyes widen and character bounces backward.
+
+Celebration:
+Character jumps, waves and smiles.
+
+Game Over:
+Character lies down with a funny dizzy expression.
+
+Create smooth transitions between animation states.
+
+### EXPORT
+
+Export:
+
+- PinkJelly.glb
+- PinkJelly.blend
+- Character texture maps.
+- Animation documentation.
+- High-quality preview PNG.
+
+The GLB must include the rig, materials and animations.
+
+---
+
+# PART 5 — ADDITIONAL CHARACTER GENERATION
+
+Generate five variations from the master mascot design.
+
+All characters must share the same skeleton and animation structure.
+
+01. BlueJelly.glb
+
+Color: Bright blue.
+
+Personality: Cool and adventurous.
+
+02. GreenJelly.glb
+
+Color: Lime green.
+
+Personality: Energetic and funny.
+
+03. YellowJelly.glb
+
+Color: Golden yellow.
+
+Personality: Cheerful and playful.
+
+04. PurpleJelly.glb
+
+Color: Royal purple.
+
+Personality: Magical and mysterious.
+
+05. OrangeJelly.glb
+
+Color: Bright orange.
+
+Personality: Brave and adventurous.
+
+Preserve identical proportions, rig compatibility and animation naming.
+
+Where possible, reuse the base mesh and change material parameters rather than storing six unnecessary copies of the same geometry.
+
+---
+
+# PART 6 — MASCOT ACCESSORY GENERATION
+
+Create the following independent 3D accessory models.
+
+| Asset | Filename |
+|---|---|
+| Royal crown | Crown.glb |
+| Baseball cap | BaseballCap.glb |
+| Sunglasses | Sunglasses.glb |
+| Wizard hat | WizardHat.glb |
+| Cowboy hat | CowboyHat.glb |
+| Party hat | PartyHat.glb |
+| Golden halo | GoldenHalo.glb |
+| Rainbow trail | RainbowTrail |
+| Star trail | StarTrail |
+| Fire trail | FireTrail |
+
+Accessories must attach to appropriate character bones or sockets.
+
+They must support character animation without clipping excessively through the body.
+
+---
+
+# PART 7 — SIX WORLD ENVIRONMENT GENERATION PROMPTS
+
+Generate six complete modular 3D environments.
+
+Every world must include:
+
+- Reusable track sections.
+- Ground and track materials.
+- Decorative props.
+- Background scenery.
+- Sky environment.
+- Lighting setup.
+- Environmental particle effects.
+- World-specific obstacle skins.
+- World transition assets.
+
+All track sections must fit together seamlessly.
+
+## WORLD 01 — SKY WORLD
+
+Folder:
+
+GameAssets/Worlds/SkyWorld/
+
+MASTER PROMPT:
+
+Create a beautiful stylized 3D floating-island environment for a colorful cartoon endless runner.
+
+The scene features:
+
+- Bright blue sky.
+- Soft white clouds.
+- Floating islands.
+- Wooden running bridges.
+- Colorful fantasy vegetation.
+- Distant floating mountains.
+- Waterfalls flowing from floating islands.
+- Small decorative flying birds.
+- Bright sunlight.
+- Soft atmospheric depth.
+- Colorful cartoon materials.
+
+Create modular track platforms with seamless front and back connections.
+
+Generate:
+
+SkyTrack_A.glb
+
+SkyTrack_B.glb
+
+SkyTrack_C.glb
+
+SkyIsland.glb
+
+SkyClouds.glb
+
+SkyBridge.glb
+
+SkyTree.glb
+
+SkyBackground.png
+
+SkySkybox assets.
+
+## WORLD 02 — JUNGLE WORLD
+
+Folder:
+
+GameAssets/Worlds/JungleWorld/
+
+MASTER PROMPT:
+
+Create a lush colorful stylized tropical jungle environment for a 3D mobile endless runner.
+
+Include:
+
+- Large tropical trees.
+- Vines.
+- Tropical flowers.
+- Bamboo.
+- Wooden bridges.
+- Stone platforms.
+- Waterfalls.
+- River scenery.
+- Decorative jungle plants.
+- Distant mountains.
+- Bright filtered sunlight.
+
+Generate:
+
+JungleTrack_A.glb
+
+JungleTrack_B.glb
+
+JungleTrack_C.glb
+
+JungleTree.glb
+
+JungleVines.glb
+
+JungleBridge.glb
+
+JungleRocks.glb
+
+JunglePlants.glb
+
+JungleBackground.png
+
+## WORLD 03 — CANDY WORLD
+
+Folder:
+
+GameAssets/Worlds/CandyWorld/
+
+MASTER PROMPT:
+
+Create a magical colorful candy-themed 3D endless runner world.
+
+Include:
+
+- Candy-colored tracks.
+- Giant lollipops.
+- Chocolate platforms.
+- Jelly decorations.
+- Gumdrop hills.
+- Candy canes.
+- Marshmallow clouds.
+- Colorful sugar crystals.
+- Bright pastel lighting.
+- Glossy candy materials.
+
+Generate:
+
+CandyTrack_A.glb
+
+CandyTrack_B.glb
+
+CandyTrack_C.glb
+
+CandyLollipop.glb
+
+CandyCastle.glb
+
+ChocolateBridge.glb
+
+CandyTrees.glb
+
+GumdropProps.glb
+
+CandyBackground.png
+
+## WORLD 04 — SNOW WORLD
+
+Folder:
+
+GameAssets/Worlds/SnowWorld/
+
+MASTER PROMPT:
+
+Create a beautiful stylized snowy mountain environment for a 3D cartoon endless runner.
+
+Include:
+
+- Snow-covered running paths.
+- Ice platforms.
+- Frozen bridges.
+- Pine trees.
+- Snow-covered rocks.
+- Snowflakes.
+- Frozen waterfalls.
+- Distant snowy mountains.
+- Blue winter sky.
+- Soft atmospheric lighting.
+
+Generate:
+
+SnowTrack_A.glb
+
+SnowTrack_B.glb
+
+SnowTrack_C.glb
+
+SnowPineTrees.glb
+
+SnowBridge.glb
+
+IcePlatforms.glb
+
+SnowRocks.glb
+
+SnowParticles.png
+
+SnowBackground.png
+
+## WORLD 05 — LAVA WORLD
+
+Folder:
+
+GameAssets/Worlds/LavaWorld/
+
+MASTER PROMPT:
+
+Create a stylized cartoon volcanic endless runner environment.
+
+Include:
+
+- Dark volcanic rocks.
+- Glowing lava rivers.
+- Lava bridges.
+- Floating embers.
+- Volcanic mountains.
+- Glowing crystals.
+- Fire particles.
+- Orange and red lighting.
+- Safe elevated running platforms.
+
+Generate:
+
+LavaTrack_A.glb
+
+LavaTrack_B.glb
+
+LavaTrack_C.glb
+
+LavaRocks.glb
+
+LavaBridge.glb
+
+LavaCrystals.glb
+
+VolcanoBackground.png
+
+LavaParticles.png
+
+## WORLD 06 — NEON CITY
+
+Folder:
+
+GameAssets/Worlds/NeonCity/
+
+MASTER PROMPT:
+
+Create a futuristic colorful 3D neon city environment for a cartoon endless runner.
+
+Include:
+
+- Futuristic skyscrapers.
+- Glowing roads.
+- Neon signs.
+- Holographic advertisements.
+- Animated light strips.
+- Futuristic bridges.
+- Floating platforms.
+- Cyberpunk-inspired colorful scenery.
+- Blue, purple, pink and cyan illumination.
+
+Keep the style friendly and suitable for a family-oriented mobile game.
+
+Generate:
+
+NeonTrack_A.glb
+
+NeonTrack_B.glb
+
+NeonTrack_C.glb
+
+NeonBuildings.glb
+
+NeonBridge.glb
+
+NeonSigns.glb
+
+NeonProps.glb
+
+NeonBackground.png
+
+---
+
+# PART 8 — 15 OBSTACLE 3D MODEL PROMPTS
+
+Create each obstacle as a separate optimized 3D asset.
+
+All models must have proper origins, collision dimensions and animation pivot points.
+
+01. WoodenBlock.glb
+
+Create a colorful wooden obstacle block with rounded edges and cartoon textures.
+
+02. RotatingHammer.glb
+
+Create a large cartoon hammer with a central rotating shaft. Provide a looping rotation animation.
+
+03. MovingBlock.glb
+
+Create a heavy colorful block that moves horizontally between lanes.
+
+04. RollingBall.glb
+
+Create a glossy oversized cartoon ball with a rolling animation.
+
+05. SpinningBar.glb
+
+Create a horizontal rotating barrier with a visible rotation pivot.
+
+06. SlidingGate.glb
+
+Create a mechanical sliding gate with opening and closing animation.
+
+07. RoadGap.glb
+
+Create a modular track-gap visual with clean edge geometry and suitable fall boundaries.
+
+08. FallingPlatform.glb
+
+Create a platform that tilts and drops after activation.
+
+09. GiantFan.glb
+
+Create a giant colorful industrial cartoon fan with spinning blades.
+
+10. MovingBridge.glb
+
+Create a modular moving bridge with animated horizontal or vertical movement.
+
+11. SwingingPendulum.glb
+
+Create a swinging obstacle with a visible pivot and looping pendulum animation.
+
+12. RotatingBarrier.glb
+
+Create a colorful rotating cross-shaped barrier.
+
+13. JumpObstacle.glb
+
+Create a low obstacle designed to be avoided by jumping.
+
+14. LowCeilingBarrier.glb
+
+Create a ceiling obstacle requiring the player to slide underneath.
+
+15. MovingLaserGate.glb
+
+Create a futuristic animated laser gate with visible energy beams.
+
+All obstacle assets must be exportable individually and reusable across multiple worlds through material variations.
+
+---
+
+# PART 9 — COIN AND POWER-UP MODEL GENERATION
+
+## Coins
+
+Generate:
+
+GoldCoin.glb
+
+SilverCoin.glb
+
+SpecialCoin.glb
+
+Each coin must have:
+
+- Rounded beveled geometry.
+- Metallic material.
+- Visible emblem.
+- Rotating animation.
+- Coin collection animation.
+
+## Power-ups
+
+Generate:
+
+CoinMagnet.glb
+
+ShieldPowerUp.glb
+
+SpeedBoost.glb
+
+FlyingWings.glb
+
+Create attractive glowing models with readable silhouettes.
+
+Each power-up must have an activation effect and a collection animation.
+
+---
+
+# PART 10 — ARTWORK GENERATION
+
+Generate actual 2D artwork for all major game screens.
+
+Use consistent cartoon art direction.
+
+### Main menu background
+
+Filename:
+
+UI/Backgrounds/MainMenuBackground.png
+
+Prompt:
+
+Create a high-quality colorful 3D cartoon landscape for a mobile endless runner game. Show a winding running track, floating islands, lush colorful vegetation, blue skies, clouds and distant fantasy scenery. Leave clear visual space in the center for game menu buttons. Do not include text or logos. Landscape 16:9 composition.
+
+### Character selection background
+
+Filename:
+
+UI/Backgrounds/CharacterSelection.png
+
+Prompt:
+
+Create a colorful magical character-selection stage for a cartoon mobile game. Use a bright platform in the center, floating decorative stars, soft clouds and a colorful fantasy environment. Leave space for six character cards and selection controls. No text.
+
+### Game-over background
+
+Filename:
+
+UI/Backgrounds/GameOverBackground.png
+
+Prompt:
+
+Create a funny cartoon game-over environment with a pink jelly character sitting on the track after a harmless funny fall. Use colorful scenery, expressive character acting and a cheerful atmosphere rather than frightening imagery. Leave readable space for score and restart controls.
+
+### Shop background
+
+Filename:
+
+UI/Backgrounds/ShopBackground.png
+
+Prompt:
+
+Create a colorful fantasy toy-shop environment with display pedestals, glowing decorations, bright materials and space for character previews and purchase cards.
+
+### Daily rewards background
+
+Filename:
+
+UI/Backgrounds/RewardsBackground.png
+
+Prompt:
+
+Create a colorful cartoon treasure-reward environment featuring a golden chest, floating coins, stars, gifts and magical sparkles. Leave clear space for seven reward cards.
+
+### Settings background
+
+Filename:
+
+UI/Backgrounds/SettingsBackground.png
+
+Prompt:
+
+Create a cheerful colorful game settings background with soft gradients, floating stars and subtle fantasy scenery. Leave a clear readable central panel.
+
+### Achievement background
+
+Filename:
+
+UI/Backgrounds/AchievementsBackground.png
+
+Prompt:
+
+Create a premium cartoon trophy-room background with golden trophies, colorful badges, stars, ribbons and collectible rewards. Leave clear space for achievement cards.
+
+---
+
+# PART 11 — COMPLETE UI GRAPHICS GENERATION
+
+Generate the following assets:
+
+UI/Logo/WobblyRun_Logo.png
+
+UI/Logo/WobblyRun_Logo_Transparent.png
+
+UI/Icons/AppIcon_512.png
+
+UI/Icons/Play.png
+
+UI/Icons/Character.png
+
+UI/Icons/Shop.png
+
+UI/Icons/Rewards.png
+
+UI/Icons/Achievements.png
+
+UI/Icons/Settings.png
+
+UI/Icons/Share.png
+
+UI/Icons/Coin.png
+
+UI/Icons/Pause.png
+
+UI/Icons/Jump.png
+
+UI/Icons/Slide.png
+
+UI/Icons/Shield.png
+
+UI/Icons/Magnet.png
+
+UI/Icons/SpeedBoost.png
+
+UI/Icons/Wings.png
+
+UI/Buttons/GreenButton.png
+
+UI/Buttons/BlueButton.png
+
+UI/Buttons/PurpleButton.png
+
+UI/Buttons/OrangeButton.png
+
+UI/Panels/RoundedPanel.png
+
+UI/Panels/CharacterCard.png
+
+UI/Panels/RewardCard.png
+
+UI/Panels/AchievementCard.png
+
+UI/Panels/ShopCard.png
+
+### UI MASTER PROMPT
+
+Create a professional colorful 3D cartoon mobile-game interface asset pack for Wobbly Run.
+
+Use:
+
+- Rounded shapes.
+- Soft shadows.
+- Glossy materials.
+- Friendly colors.
+- Bold readable typography.
+- Clear icon silhouettes.
+- Consistent border radii.
+- Colorful highlights.
+- Accessible contrast.
+
+Create separate transparent PNG assets for icons and buttons.
+
+Use SVG for scalable interface elements when suitable.
+
+Do not bake interface text into background artwork.
+
+All text must be rendered dynamically using the game's UI system.
+
+---
+
+# PART 12 — LOGO AND BRANDING GENERATION
+
+## Wobbly Run logo
+
+Filename:
+
+Branding/WobblyRun_Logo.png
+
+MASTER PROMPT:
+
+Create an original professional mobile-game logo for a game named WOBBLY RUN.
+
+Use playful rounded 3D typography with:
+
+- Yellow and orange letters.
+- Blue and cyan accent colors.
+- Thick dark-purple outline.
+- Glossy highlights.
+- Soft 3D extrusion.
+- A cute pink jelly mascot integrated into the logo.
+- Energetic cartoon appearance.
+
+Display the exact wording:
+
+WOBBLY RUN
+
+Below it, display:
+
+by ShriTechKit
+
+Create a transparent background version.
+
+Also create:
+
+- Horizontal logo.
+- Square logo.
+- Compact app icon.
+- Splash logo.
+- Promotional logo.
+
+Ensure all displayed wording is spelled correctly.
+
+## Android app icon
+
+Filename:
+
+Branding/AppIcon_512.png
+
+Generate a square 512 × 512 icon featuring the pink jelly mascot, colorful background and strong recognizable silhouette.
+
+Also create Android adaptive icon foreground and background assets.
+
+---
+
+# PART 13 — ANIMATION AND VFX GENERATION
+
+Generate reusable effects:
+
+Effects/CoinSparkle.png
+
+Effects/JumpDust.png
+
+Effects/LandingDust.png
+
+Effects/CollisionStars.png
+
+Effects/ShieldGlow.png
+
+Effects/MagnetGlow.png
+
+Effects/SpeedTrail.png
+
+Effects/FlyingWingsGlow.png
+
+Effects/LavaEmbers.png
+
+Effects/Snowflakes.png
+
+Effects/NeonParticles.png
+
+Effects/CelebrationConfetti.png
+
+Use sprite sheets where appropriate.
+
+Recommended sprite-sheet dimensions:
+
+- Small effects: 512 × 512.
+- Medium effects: 1024 × 1024.
+- Large effects: 2048 × 2048.
+
+Use transparent backgrounds and evenly sized frames.
+
+Document frame dimensions, frame count, playback speed and animation loop behavior.
+
+---
+
+# PART 14 — AUDIO GENERATION PROMPTS
+
+Create original audio assets.
+
+Use WAV for master sound effects and OGG for optimized game playback.
+
+## Sound effects
+
+Audio/SFX/Footsteps.ogg
+
+Prompt: Short playful squishy jelly footsteps, soft cartoon impact, seamless variation.
+
+Audio/SFX/Jump.ogg
+
+Prompt: Cheerful springy cartoon jump sound with a quick upward whoosh.
+
+Audio/SFX/Landing.ogg
+
+Prompt: Soft rubbery jelly landing sound with a gentle bounce.
+
+Audio/SFX/Slide.ogg
+
+Prompt: Short smooth sliding whoosh.
+
+Audio/SFX/CoinCollect.ogg
+
+Prompt: Bright sparkling metallic coin pickup sound.
+
+Audio/SFX/Collision.ogg
+
+Prompt: Funny harmless cartoon boing with a soft impact.
+
+Audio/SFX/ShieldActivate.ogg
+
+Prompt: Magical protective energy activation.
+
+Audio/SFX/MagnetActivate.ogg
+
+Prompt: Short magnetic energy pull effect.
+
+Audio/SFX/SpeedBoost.ogg
+
+Prompt: Energetic rising speed whoosh.
+
+Audio/SFX/FlyingWings.ogg
+
+Prompt: Magical uplifting flutter and sparkle.
+
+Audio/SFX/GameOver.ogg
+
+Prompt: Funny soft descending cartoon musical cue.
+
+Audio/SFX/Celebration.ogg
+
+Prompt: Cheerful short victory fanfare.
+
+## Background music
+
+Generate original royalty-free compositions.
+
+Audio/Music/MenuTheme.ogg
+
+Audio/Music/SkyWorld.ogg
+
+Audio/Music/JungleWorld.ogg
+
+Audio/Music/CandyWorld.ogg
+
+Audio/Music/SnowWorld.ogg
+
+Audio/Music/LavaWorld.ogg
+
+Audio/Music/NeonCity.ogg
+
+Music requirements:
+
+- Loopable.
+- No abrupt beginning or ending.
+- Cheerful and energetic.
+- Family-friendly.
+- Appropriate for endless gameplay.
+- No copyrighted melodies.
+
+Target optimized OGG playback with reasonable mobile file sizes.
+
+---
+
+# PART 15 — ASSET PRODUCTION AND EXPORT PIPELINE
+
+For every 3D asset:
+
+1. Generate or model the geometry.
+2. Create UV coordinates.
+3. Create materials.
+4. Bake or export textures.
+5. Set the correct origin.
+6. Optimize polygon count.
+7. Check normals.
+8. Check texture references.
+9. Add rigging if needed.
+10. Add animations if needed.
+11. Export the model.
+12. Re-import and validate the exported model.
+13. Generate a preview image.
+14. Integrate it into the LibGDX asset pipeline.
+
+Use PBR textures only where supported by the actual renderer and material pipeline.
+
+Do not assume every Blender material node exports identically to the game engine.
+
+Create fallback materials for mobile rendering.
+
+Recommended texture resolutions:
+
+| Asset | Resolution |
+|---|---|
+| Main mascot | 1024 × 1024 |
+| Character variants | Reuse shared textures |
+| World textures | 1024 × 1024 |
+| Major environment textures | 2048 × 2048 |
+| Small props | 512 × 512 |
+| UI icons | 256 × 256 |
+| App icon | 512 × 512 |
+| Splash artwork | 1920 × 1080 |
+| Game backgrounds | 1920 × 1080 |
+
+Use ETC2 or ASTC texture compression when appropriate for device compatibility.
+
+Generate lower-detail models for low-end devices.
+
+---
+
+# PART 16 — ASSET VALIDATION
+
+Create an asset manifest:
+
+Documentation/Asset_Manifest.csv
+
+Include:
+
+- Asset ID.
+- Asset name.
+- File path.
+- Format.
+- Dimensions.
+- Polygon count.
+- Texture resolution.
+- Animation names.
+- Material names.
+- Loading method.
+- Integration status.
+
+Create an automated asset-validation script.
+
+It must check:
+
+- File existence.
+- Correct file extension.
+- Valid model files.
+- Valid textures.
+- Missing materials.
+- Missing animation references.
+- Duplicate assets.
+- Excessive texture sizes.
+- Invalid asset paths.
+
+Never include references to nonexistent files.
+
+If an asset cannot be generated, clearly report it as missing and provide its exact generation instructions.
+
+---
+
+# PART 17 — COMPLETE ANDROID STUDIO INTEGRATION
+
+Integrate every asset into the actual game.
+
+Do not leave generated artwork unused.
+
+Implement:
+
+- Model loading.
+- Model caching.
+- Texture loading.
+- Texture atlas management.
+- Animation controllers.
+- Material management.
+- Object pooling.
+- Asset disposal.
+- Screen transitions.
+- World environment switching.
+- Character customization.
+- Obstacle animations.
+- Particle effects.
+- Sound management.
+
+Use an AssetManager or an equivalent controlled asset-loading system.
+
+Use the actual supported model loader and verify all exported model files before integration.
+
+---
+
+# PART 18 — PROJECT DELIVERY STRUCTURE
+
+Deliver this complete structure:
+
+WobblyRun_Complete/
+
+├── AndroidStudioProject/
+│   ├── settings.gradle
+│   ├── build.gradle
+│   ├── gradle.properties
+│   ├── core/
+│   ├── android/
+│   └── README.md
+│
+├── GameAssets/
+│   ├── Characters/
+│   ├── Accessories/
+│   ├── Worlds/
+│   │   ├── SkyWorld/
+│   │   ├── JungleWorld/
+│   │   ├── CandyWorld/
+│   │   ├── SnowWorld/
+│   │   ├── LavaWorld/
+│   │   └── NeonCity/
+│   ├── Obstacles/
+│   ├── Coins/
+│   ├── PowerUps/
+│   ├── Textures/
+│   ├── Animations/
+│   ├── UI/
+│   ├── Backgrounds/
+│   ├── Effects/
+│   ├── Audio/
+│   └── Branding/
+│
+├── BlenderProjects/
+│   ├── Characters/
+│   ├── Worlds/
+│   ├── Obstacles/
+│   └── Accessories/
+│
+├── Documentation/
+│   ├── Architecture.pdf
+│   ├── Asset_Manifest.csv
+│   ├── Asset_Generation_Prompts.pdf
+│   ├── Integration_Guide.pdf
+│   ├── Build_Instructions.pdf
+│   └── Testing_Checklist.pdf
+│
+└── Release/
+    ├── WobblyRun.apk
+    └── WobblyRun.aab
+
+---
+
+# PART 19 — QUALITY ASSURANCE
+
+Test:
+
+- Android API 23 compatibility.
+- Current Android versions.
+- Landscape orientation.
+- Different screen resolutions.
+- Low-end hardware.
+- Touch gesture accuracy.
+- Animation transitions.
+- Obstacle collision.
+- Safe procedural generation.
+- Power-up functionality.
+- Coin collection.
+- Local saving.
+- Character selection.
+- Rewards.
+- Achievements.
+- Audio.
+- Native sharing.
+- Background/resume.
+- Memory consumption.
+- Frame rate.
+
+Run actual Gradle builds and tests whenever possible.
+
+Do not claim success without verification.
+
+---
+
+# PART 20 — DEVELOPMENT EXECUTION ORDER
+
+Follow this exact order.
+
+PHASE 1:
+Create the Android Studio project and working endless runner MVP.
+
+PHASE 2:
+Generate the pink jelly mascot and its complete animation rig.
+
+PHASE 3:
+Generate the five additional character variants and accessories.
+
+PHASE 4:
+Generate the six world environments and modular track sections.
+
+PHASE 5:
+Generate all 15 obstacles, coins and four power-ups.
+
+PHASE 6:
+Generate the complete UI, backgrounds, logo, icon and branding.
+
+PHASE 7:
+Generate original audio, music and particle effects.
+
+PHASE 8:
+Integrate all assets and implement all eleven game screens.
+
+PHASE 9:
+Implement saving, sharing, rewards, achievements and shop.
+
+PHASE 10:
+Test, optimize, compile and prepare signed Android releases.
+
+At the end of each phase:
+
+- List created files.
+- List generated assets.
+- List missing assets.
+- Report build status.
+- Report tests performed.
+- Provide the next phase's exact starting point.
+
+Never silently skip a deliverable.
+
+---
+
+# FINAL ACCEPTANCE CRITERIA
+
+The project is complete only when:
+
+1. Android Studio can open the project.
+2. Gradle synchronization succeeds.
+3. The Android application compiles.
+4. The game launches on a physical Android device.
+5. The jelly character is rendered in 3D.
+6. The character can run, change lanes, jump and slide.
+7. Obstacles spawn and collisions work.
+8. Coins can be collected.
+9. The track continues endlessly.
+10. Six worlds are implemented.
+11. All requested screens work.
+12. Character selection and shop work.
+13. Rewards and achievements save locally.
+14. Audio works offline.
+15. Sharing uses native Android intents.
+16. No essential assets are missing.
+17. The game operates without internet.
+18. The application ID is exactly com.ShriTechKit.WobblyRun.
+19. A signed APK and AAB can be generated.
+
+START NOW.
+
+First create the actual Android Studio project. Then create the original 3D mascot, its rig and animations. Continue through every phase until the complete game and all deliverables are produced.
+
+Do not substitute screenshots of a game for actual playable functionality.
+
+Do not substitute written model descriptions for actual 3D assets.
+
+Do not substitute mockups for functional screens.
+
+Build the real game.

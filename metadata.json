@@ -1,0 +1,6 @@
+{
+  "name": "Wobbly Run",
+  "description": "Offline 3D endless runner game by ShriTechKit featuring wobbly jelly characters, 6 worlds, 15 obstacles, power-ups, shops, rewards, and achievements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
